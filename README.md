@@ -1,6 +1,6 @@
-# Hi, I'm zero-ahmed
+# Hi, I'm Ahmed
 
-I build iOS tweaks, apps, and open-source tools.
+I build iOS tweaks, apps, and other stuff.
 
 ## Projects
 - **[OneHandPlus](https://github.com/zero-ahmed/OneHandPlus)** — Samsung One Hand Operation+ & Quick Tools gesture sidebar for iOS 9–16+ (Rootful & Rootless).
